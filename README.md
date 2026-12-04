@@ -82,6 +82,17 @@ Con Android SDK y Java configurados, puedes compilar las variantes de depuració
 
 Las variantes disponibles son `fdroid` y `playstore`.
 
+## ⚠️ Nota sobre Alertas de Antivirus (Falsos Positivos)
+
+Si al escanear el APK compilado en plataformas como **VirusTotal** o mediante antivirus comerciales (por ejemplo, K7GW) observas alertas clasificadas como **Trojan** o **Riskware**, debes saber que se trata de un **falso positivo**. 
+
+Debido a la naturaleza de un lanzador (launcher) de consola y terminal, la aplicación requiere permisos avanzados y características de sistema que las herramientas de seguridad heurísticas suelen marcar de forma genérica:
+- **Administrador de dispositivos (`BIND_DEVICE_ADMIN`)**: Utilizado exclusivamente para permitir apagar o bloquear la pantalla mediante comandos de la consola.
+- **Permisos amplios del sistema**: Acceso a llamadas, contactos, SMS, cámara, ubicación y `QUERY_ALL_PACKAGES` para gestionar la interfaz de inicio y las herramientas de terminal.
+- **Ejecución de procesos y comandos**: Capacidades de terminal que interactúan con comandos del sistema y con Termux.
+
+El código fuente es 100% abierto y transparente. Estas capacidades son estrictamente funcionales para proporcionar la experiencia completa de una terminal interactiva y un lanzador de aplicaciones en Android.
+
 ## Guía
 
 Consulta la [guía de usuario en español](docs/USER_GUIDE.md) y el archivo [COMMANDS.md](COMMANDS.md) para conocer todos los comandos y ajustes avanzados.
